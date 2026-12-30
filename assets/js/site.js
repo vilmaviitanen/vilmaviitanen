@@ -18,8 +18,9 @@
     var title = en ? (n.otsikko_en || n.otsikko) : n.otsikko;
     var text = en ? (n.teksti_en || n.teksti) : n.teksti;
     var img = n.kuva ? '<img src="' + esc(n.kuva) + '" alt="' + esc(title) + '" loading="lazy" style="object-position:' + esc(n.kuvan_kohta || '50% 50%') + '">' : '';
+    var more = n.linkki ? '<span class="more">' + (en ? 'Read the article' : 'Lue uutinen') + ' <span aria-hidden="true">→</span></span>' : '';
     var tag = n.linkki ? 'a href="' + esc(n.linkki) + '"' : 'div';
-    return '<' + tag + ' class="card">' + img + '<div class="card-body"><div class="eyebrow">' + esc(t) + ' · ' + esc(dateLabel(n.pvm)) + '</div><h3>' + esc(title) + '</h3><p>' + esc(text) + '</p></div></' + tag.split(' ')[0] + '>';
+    return '<' + tag + ' class="card">' + img + '<div class="card-body"><div class="eyebrow">' + esc(t) + ' · ' + esc(dateLabel(n.pvm)) + '</div><h3>' + esc(title) + '</h3><p>' + esc(text) + '</p>' + more + '</div></' + tag.split(' ')[0] + '>';
   }
   var newsEl = document.getElementById('news');
   if (newsEl) {

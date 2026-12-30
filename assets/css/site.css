@@ -55,6 +55,9 @@ nav.top{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-con
 .news img{width:100%;aspect-ratio:16/9;object-fit:cover}
 .news h3{margin:0;font-size:21px;line-height:1.3}
 .news p{margin:0;color:var(--muted2);font-size:16px}
+.news .card-body{flex:1}
+.news .more{margin-top:auto;padding-top:8px;color:var(--accent);font-size:16px;font-weight:600}
+.news a.card:hover .more{color:var(--accent-hover);text-decoration:underline}
 .news-all{grid-template-columns:1fr}
 .news-all .card{flex-direction:row;flex-wrap:wrap}
 .news-all img{flex:1 1 320px;max-width:420px;aspect-ratio:16/10}
