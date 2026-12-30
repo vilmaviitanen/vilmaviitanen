@@ -1,6 +1,8 @@
 # Ylläpito-ohje: vilmaviitanen.fi
 
-Tämä on nyrkkeilijä Vilma Viitasen nettisivu (Road to Los Angeles 2028). Sivu on tavallinen staattinen HTML-sivu. Cloudflare Pages julkaisee sen automaattisesti aina, kun tähän repoon tallennetaan muutos (main-haara). Build-vaihetta ei ole.
+Tämä on nyrkkeilijä Vilma Viitasen nettisivu (Road to Los Angeles 2028). Sivu on tavallinen staattinen HTML-sivu. Cloudflare (Workers-projekti `vilmaviitanen`) julkaisee sen automaattisesti noin minuutissa aina, kun tähän repoon tallennetaan muutos (main-haara). Build-vaihetta ei ole. Asetukset ovat tiedostossa `wrangler.jsonc`: älä muuta sitä.
+
+Osoitteet: pääosoite on vilmaviitanen.fi (myös www). Osoitteet vilmaviitanen.com ja www.vilmaviitanen.com ohjautuvat sinne Cloudflaren ohjaussäännöllä.
 
 Sivua päivittävät Vilma, Lauri Anttila (sponsorivastaava) ja Matias Koistinen (fysiikkavalmentaja) Clauden kautta. He eivät ole koodareita: tee muutos, näytä lyhyesti mitä muuttui ja tallenna (commit + push main-haaraan), kun he sanovat ok.
 
