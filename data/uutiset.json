@@ -7,7 +7,8 @@
     "otsikko_en": "Finnish title number 13",
     "teksti_en": "The final of the Finnish Championships in Oulu ended 5–0. Vilma's 13th national title and her third tournament win of the season.",
     "kuva": "/assets/img/uutiset/2026-12-sm-voitto.jpg",
-    "kuvan_kohta": "50% 35%"
+    "kuvan_kohta": "50% 35%",
+    "linkki": "https://www.aamulehti.fi/urheilu/art-2000012463389.html"
   },
   {
     "pvm": "2026-11-01",
@@ -26,16 +27,8 @@
     "otsikko": "Turnausvoitto Tanskassa",
     "teksti": "Kaksi ottelua, kaksi voittoa ja kulta. Finaalissa kaatui hallitseva Suomen mestari.",
     "otsikko_en": "Tournament win in Denmark",
-    "teksti_en": "Two fights, two wins and gold. In the final Vilma beat the reigning Finnish champion."
-  },
-  {
-    "pvm": "2026-08",
-    "tyyppi": "leiri",
-    "otsikko": "Leirillä Pajulahdessa",
-    "teksti": "Elokuun leirijakso Pajulahden urheiluopistolla.",
-    "otsikko_en": "Training camp in Pajulahti",
-    "teksti_en": "August training camp at the Pajulahti sports institute.",
-    "kuva": "/assets/img/uutiset/2026-08-pajulahti.jpg",
+    "teksti_en": "Two fights, two wins and gold. In the final Vilma beat the reigning Finnish champion.",
+    "kuva": "/assets/img/uutiset/2026-10-tanska.jpg",
     "kuvan_kohta": "50% 20%"
   }
 ]
