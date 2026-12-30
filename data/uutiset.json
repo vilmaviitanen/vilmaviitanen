@@ -1,0 +1,41 @@
+[
+  {
+    "pvm": "2026-12-06",
+    "tyyppi": "ottelu",
+    "otsikko": "Suomen mestaruus numero 13",
+    "teksti": "Oulun SM-kisojen finaali päättyi 5–0. Uran 13. Suomen mestaruus ja kauden kolmas turnausvoitto.",
+    "otsikko_en": "Finnish title number 13",
+    "teksti_en": "The final of the Finnish Championships in Oulu ended 5–0. Vilma's 13th national title and her third tournament win of the season.",
+    "kuva": "/assets/img/uutiset/2026-12-sm-voitto.jpg",
+    "kuvan_kohta": "50% 35%"
+  },
+  {
+    "pvm": "2026-11-01",
+    "tyyppi": "ottelu",
+    "otsikko": "Maailmanmestari kaatui Tammerissa",
+    "teksti": "Kolme ottelua, kolme voittoa. Tammer-turnauksen finaalissa voitto hallitsevasta maailmanmestarista, uran tähän asti suurin voitto.",
+    "otsikko_en": "World champion beaten at Tammer",
+    "teksti_en": "Three fights, three wins. In the final of the Tammer tournament Vilma beat the reigning world champion, the biggest win of her career so far.",
+    "kuva": "/assets/img/uutiset/2026-11-tammer.jpg",
+    "kuvan_kohta": "50% 30%",
+    "linkki": "https://yle.fi/a/74-20254479"
+  },
+  {
+    "pvm": "2026-10-11",
+    "tyyppi": "ottelu",
+    "otsikko": "Turnausvoitto Tanskassa",
+    "teksti": "Kaksi ottelua, kaksi voittoa ja kulta. Finaalissa kaatui hallitseva Suomen mestari.",
+    "otsikko_en": "Tournament win in Denmark",
+    "teksti_en": "Two fights, two wins and gold. In the final Vilma beat the reigning Finnish champion."
+  },
+  {
+    "pvm": "2026-08",
+    "tyyppi": "leiri",
+    "otsikko": "Leirillä Pajulahdessa",
+    "teksti": "Elokuun leirijakso Pajulahden urheiluopistolla.",
+    "otsikko_en": "Training camp in Pajulahti",
+    "teksti_en": "August training camp at the Pajulahti sports institute.",
+    "kuva": "/assets/img/uutiset/2026-08-pajulahti.jpg",
+    "kuvan_kohta": "50% 20%"
+  }
+]
